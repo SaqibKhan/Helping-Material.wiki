@@ -1,0 +1,1 @@
+[.NET Core](https://amitpnk.github.io/interview-questions/#/?id=table-of-contents)
